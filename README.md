@@ -2,6 +2,9 @@
 
 個人開発 SNS バックエンドを **x-algorithm（X For You feed OSS）の設計思想** から学びながら、**コピペで実装できる** 連載です。**第15回（`v1.5`）で完結**しています。
 
+- **Repository:** https://github.com/maeplego/sns-tutorial-x
+- **Related:** productized learning API [`sns-x-api`](https://github.com/maeplego/sns-x-api) · frontend [`sns-x-frontend`](https://github.com/maeplego/sns-x-frontend)
+
 全体の段と、何を何回で足したかは **[第1〜15回の地図](articles/16-series-map.md)** にまとめてあります。
 
 - **スコープ:** API のみ（curl / HTTPie / OpenAPI）
